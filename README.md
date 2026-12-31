@@ -93,6 +93,7 @@ The owners supplied the operating figures. These inputs are unaudited. The case 
 - **Case 1.** The Python model includes 68 reconciliation checks against the case study. The Excel model includes a reconciliation sheet.
 - **Case 2.** The analysis uses rounded owner estimates for 2025–2026. No independent interviews or transaction records were available to verify them. The annual estimate assumes sales on every calendar day and uses the upper winter rate of one laptop per day. Without monthly sales records by category, the study cannot establish whether the shop covered its costs in each slow month.
 - **Privacy.** The studies omit direct contact details and the names of businesses, owners, landlords, competitors, suppliers and corporate clients.
+- Both case studies were reviewed by Mr. Erman Dela Rosa Villanueva, Head of Social Sciences and Economics teacher at Chyngyz Aitmatov School.
 
 ## Reproducing the Case 1 Model
 
