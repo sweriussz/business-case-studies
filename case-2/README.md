@@ -46,3 +46,7 @@ The roadmap describes proposals. The 40% installment share is a target, and the 
 The study combines owner interviews and direct observation at the sales counter with a Business Model Canvas, competitive positioning analysis and unit economics. The owners supplied all operating figures as rounded estimates. The study had no receipts, bank statements, point-of-sale exports or independent interviews to verify them. The competitor comparison reflects the owners’ perspective and field observations.
 
 The full document presents the same six sections in English and Russian. Sections 2.2 and 2.5 explain the margin conversions and break-even calculation. Section 3.3 derives the seasonal sales estimates. The business and its competitor appear under pseudonyms.
+
+## Follow-up
+
+After receiving the recommendations, the owner resumed posting Instagram videos following a long period of inactivity. The new videos featured a wider range of products and improved production quality. The financial impact of these changes has not been measured.
